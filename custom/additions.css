@@ -267,17 +267,12 @@ body {
 }
 
 /* ===== CUSTOMISED: Nitro page panel and top bar =====
-   midnight targets the Nitro page as .homeWrapper_8iSxT3 > .container_ybUK7Z and .mainPageScroller_IRnLy8, but
-   Discord now wraps it in a scroller (scroller_0fgkqL) with the nav bar inside, so it was left square and unstyled. */
-/* the page: a rounded, bordered panel like the chat and the theme's other panels */
+   Discord wraps the Nitro page in a scroller (scroller_0fgkqL) with the nav bar inside. midnight (since Dec 2026)
+   draws the panel border on the outer .applicationStore_6U3jXZ and colours the nav bar; this adds the rest. */
+/* the page's scroller: rounded to match midnight's panel border around it, so its black corners don't show past it.
+   No border of its own: it sits just inside midnight's, which made a double border */
 .homeWrapper_8iSxT3 > .scroller_0fgkqL {
     border-radius: var(--radius-lg);
-    border: var(--border-thickness) solid var(--border-subtle);
-    box-sizing: border-box;
-    transition: border-color var(--border-hover-transition);
-}
-.homeWrapper_8iSxT3 > .scroller_0fgkqL:hover {
-    border-color: var(--border-hover);
 }
 /* the nav bar: solid black like the shop's, with a divider that page content scrolls under, as tall as the channel
    header so its links line up with midnight's title bar buttons (inbox, dev tools) floating beside it */
